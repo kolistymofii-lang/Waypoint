@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "waypoints",
+  "version": "1.0.0",
+  "name": "Waypoints",
+  "description": "Waypoints with arrows on screen",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.waypoints.WaypointClient"]
+  },
+  "depends": {
+    "fabricloader": "*",
+    "fabric-api": "*",
+    "minecraft": "*"
+  }
+}
